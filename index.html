@@ -1,0 +1,151 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-GB" lang="en-GB">
+<head>
+
+<script type="text/javascript" src="jquery-1.3.2.min.js"></script>
+<script type="text/javascript" src="verbs.js"></script>
+
+<script type="text/javascript" src="verbdrill.js"></script>
+<script type="text/javascript" src="timeline.js"></script>
+
+<link rel="stylesheet" type="text/css" href="style.css" />
+
+<script type="text/javascript">
+<!-- //
+
+(function($){
+  $.fn.shuffle = function() {
+    return this.each(function(){
+      var items = $(this).children();
+      return (items.length)
+        ? $(this).html($.shuffle(items))
+        : this;
+    });
+  }
+ 
+  $.shuffle = function(arr) {
+    for(
+      var j, x, i = arr.length; i;
+      j = parseInt(Math.random() * i),
+      x = arr[--i], arr[i] = arr[j], arr[j] = x
+    );
+    return arr;
+  }
+})(jQuery);
+ 
+ 
+    
+$(document).ready(function () {
+    verbDrill.init();
+});
+
+
+// -->
+</script>
+
+
+</head>
+
+<body>
+
+<div id="container">
+
+    <h1>Welcome to Catalan verb practice!</h1>
+
+    <form id="verbDrills">
+    
+    <div id="verb-selection" class="select-verb">
+        
+        <h2>Select verb(s)</h2>
+        <div id="custom-selection" class="select-custom-verb">
+            <div class="select-helpers">
+                <a class="select-all" rel="select-custom-verb">Select all</a>
+                <a class="select-none" rel="select-custom-verb">Select none</a>
+            </div>
+        </div>
+    
+    </div>
+    
+    <div id="main-container">
+        
+        <div id="preferences">
+        <div class="select-tense">
+            <h2>Select tense(s)</h2>
+            <div class="select-helpers">
+                <a class="select-all" rel="select-tense">Select all</a>
+                <a class="select-none" rel="select-tense">Select none</a>
+            </div>
+            <div><label><input type="checkbox" name="tense" value="present" />Present </label></div>
+        
+            <div><label><input type="checkbox" name="tense" value="past" />Past </label></div> 
+        
+            <div><label><input type="checkbox" name="tense" value="imperfect" />Imperfect </label></div>
+            <div><label><input type="checkbox" name="tense" value="perfect" />Perfect </label></div> 
+        
+        
+            <div><label><input type="checkbox" name="tense" value="pluperfect" />Pluperfect </label></div> 
+        
+            <div><label><input type="checkbox" name="tense" value="future" />Future </label></div>  
+            <div><label><input type="checkbox" name="tense" value="conditional" />Conditional </label></div>  
+        </div>
+        
+        <div id="other-preferences">
+            <div class="select-conj">
+                <h2>Select conjugation(s)</h2>
+                <div class="select-helpers">
+                    <a class="select-all" rel="select-conj">Select all</a>
+                    <a class="select-none" rel="select-conj">Select none</a>
+                </div>
+                <div class="row">
+                    <div><label><input type="checkbox" name="conj" value="0" checked />Jo</label></div> 
+                    <div><label><input type="checkbox" name="conj" value="1" checked />Tu </label></div>
+                    <div><label><input type="checkbox" name="conj" value="2" checked />Ell/Ella/Voste </label></div>
+                </div>
+                <div class="row">
+                    <div><label><input type="checkbox" name="conj" value="3" checked />Nosaltres </label></div>
+                    <div><label><input type="checkbox" name="conj" value="4" checked />Vosaltres </label></div>
+                    <div><label><input type="checkbox" name="conj" value="5" checked />Ells/Elles </label></div>
+                </div>
+            </div>
+            <h2>Other preferences</h2>
+        
+            <div class="pref select-speed">
+                <span>Speed</span>
+                    <label><input type="radio" name="speed" value="slow"/>Slow </label>
+                    <label><input type="radio" name="speed" value="medium" checked />Medium </label>
+                    <label><input type="radio" name="speed" value="fast" />Fast </label>
+            </div>
+            <div class="pref">
+                <label><input type="checkbox" id="random-order" value="0" checked />Randomize play order</label>
+            </div>
+            <div class="pref">
+                <label><input type="checkbox" id="show-pronouns" value="0" checked />Include Catalan pronouns</label>
+            </div>
+        </div>
+    
+    </form>
+    </div>
+    
+     <div id="submit"><input type="submit" value="Start Drill"></input></div>
+    
+    
+    <div id="drills">
+        <div id="prompt"></div>
+        <div id="answer"></div><span id="cat-answer"></span>
+        <div id="question-info"></div>
+        <div id="timeline"><div id="timeline-slider"></div></div>
+    </div>
+    
+    <div id="controls"><a id="start">PLAY</a><a id="pause">PAUSE</a><a id="stop">STOP</a></div>
+    
+</div>
+    
+    
+   
+    
+</div>
+
+</body>
+</html>
+
+

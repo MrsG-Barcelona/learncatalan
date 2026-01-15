@@ -1,0 +1,43 @@
+body {margin: 0; padding: 0; font-family: Tahoma, Helvetica, Arial, sans-serif; font-size: 62.5%; text-align: center; }
+
+#container {margin: 0 auto; width: 900px; }
+
+h1 {text-align: left; margin: 20px 0; font-size: 2.4em;  }
+h1, h2 {font-family: Georgia, Helvetica, Arial, sans-serif; }
+
+#verb-selection {width: 200px; float: left; text-align: left; }
+
+#main-container {width: 600px; float: left; text-align: left; }
+
+#preferences {overflow: hidden;  }
+#preferences h2, #verb-selection h2 { margin: 20px 0 10px; font-size: 1.6em; color: #666; }
+
+#main-selections { overflow: auto; }
+.select-verb, .select-tense {margin: 0 20px 20px 0; float: left; text-align: left; }
+.select-verb, .select-tense {width: 200px; }
+#other-preferences {float: left; width: 300px;margin: 0 20px 20px 0; float: left; text-align: left; }
+
+label {font-size: 1.2em; }
+.select-conj { overflow: hidden; }
+.select-conj .row label {float: left; width: 100px;  }
+.pref {margin: 2px 0;}
+.pref span { font-size: 1.2em; }
+
+
+#submit input { font-size: 2em;}
+
+#person {float: left; margin-left: 100px;}
+#verb {float: left; margin-left: 10px; }
+
+#drills {border: 1px solid #ccc; width: 400px; height: 200px; margin: 10px 0; text-align: center; position: relative; }
+#question-info {font-size: 1.6em; margin: 10px 0; position: absolute; bottom: 20px; width: 400px; }
+#prompt { font-size: 2em; color: #f00; margin: 10px 0; }
+#answer {width: 200px; }
+#cat-pronoun, #cat-answer {font-size: 2.4em; }
+#controls a {display: block; float: left; margin: 0 45px; font-size: 1.6em; cursor: pointer; color: blue; }
+#timeline {width: 400px; height: 10px; background: #ccc; position: absolute; bottom: 0px; }
+#timeline-slider {width: 0; height: 10px; background: #f00; position: absolute; bottom: 0px;}
+.select-helpers {margin: 10px 0; }
+.select-all, .select-none { font-size: 1.2em; color: blue; text-decoration: underline; padding: 0 10px 0 0; cursor: pointer; }
+
+
